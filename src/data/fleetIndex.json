@@ -1,0 +1,5451 @@
+{
+  "projects": [
+    {
+      "name": "B-veda-Imperial",
+      "files": 71
+    },
+    {
+      "name": "B-veda-Maestra",
+      "files": 41
+    },
+    {
+      "name": "BACKUPS_HOY",
+      "files": 11
+    },
+    {
+      "name": "Boveda-15-Agentes",
+      "files": 7366
+    },
+    {
+      "name": "CLI-Anything",
+      "files": 1873
+    },
+    {
+      "name": "ChatSave",
+      "files": 13
+    },
+    {
+      "name": "CodeScopeChaquopy",
+      "files": 3130
+    },
+    {
+      "name": "CodeScopeNative",
+      "files": 443
+    },
+    {
+      "name": "CodexBunkerPro",
+      "files": 8830
+    },
+    {
+      "name": "Gen2Recomped",
+      "files": 7025
+    },
+    {
+      "name": "IMPERIO_CODE_EXPORT",
+      "files": 2002
+    },
+    {
+      "name": "INVENTARIO_MAESTRO",
+      "files": 5
+    },
+    {
+      "name": "ImperialBrowserPro",
+      "files": 8
+    },
+    {
+      "name": "ImperialChatManager",
+      "files": 12
+    },
+    {
+      "name": "ImperialFirmaApp",
+      "files": 4
+    },
+    {
+      "name": "ImperialVaultApp",
+      "files": 1444
+    },
+    {
+      "name": "ImperioBugBounty",
+      "files": 15
+    },
+    {
+      "name": "ImperioBugBountyApp",
+      "files": 88
+    },
+    {
+      "name": "ImperioBugBountyNative",
+      "files": 454
+    },
+    {
+      "name": "IstmoCargo-Log-stica-Pro",
+      "files": 266
+    },
+    {
+      "name": "LiteAds_Extension",
+      "files": 5
+    },
+    {
+      "name": "PI",
+      "files": 331
+    },
+    {
+      "name": "PI_Security",
+      "files": 3
+    },
+    {
+      "name": "Qwen-Live-Delivery-Plugin",
+      "files": 159
+    },
+    {
+      "name": "SISMICOSLIDAR-PRO",
+      "files": 7
+    },
+    {
+      "name": "Software_Total_Archivo_5",
+      "files": 111
+    },
+    {
+      "name": "Stirling-PDF",
+      "files": 5989
+    },
+    {
+      "name": "TERMUX_BACKUP",
+      "files": 28
+    },
+    {
+      "name": "TronCalculator",
+      "files": 32
+    },
+    {
+      "name": "administrador-imperial",
+      "files": 7
+    },
+    {
+      "name": "agent-skills-atlas",
+      "files": 484
+    },
+    {
+      "name": "analisis_sim",
+      "files": 16
+    },
+    {
+      "name": "app-store-compliance",
+      "files": 149
+    },
+    {
+      "name": "auditor-liteads",
+      "files": 54
+    },
+    {
+      "name": "auditor_zip",
+      "files": 3
+    },
+    {
+      "name": "backend",
+      "files": 8
+    },
+    {
+      "name": "backups-bd",
+      "files": 6
+    },
+    {
+      "name": "banana3-3d-poster",
+      "files": 14
+    },
+    {
+      "name": "binance-spot-trading-bot",
+      "files": 13
+    },
+    {
+      "name": "biosensor-pulso-pro",
+      "files": 15
+    },
+    {
+      "name": "bunker-chat-completo-20261007-1945",
+      "files": 8
+    },
+    {
+      "name": "busqueda-semantica",
+      "files": 17
+    },
+    {
+      "name": "carbon_real",
+      "files": 201
+    },
+    {
+      "name": "carbon_test",
+      "files": 244
+    },
+    {
+      "name": "chat-save",
+      "files": 11
+    },
+    {
+      "name": "chatgpt-context",
+      "files": 20
+    },
+    {
+      "name": "claude_files",
+      "files": 4
+    },
+    {
+      "name": "codeatlas",
+      "files": 39
+    },
+    {
+      "name": "codeatlas-old-20261008-1822",
+      "files": 25
+    },
+    {
+      "name": "codeatlas-para-gpt",
+      "files": 22
+    },
+    {
+      "name": "codeatlas-update",
+      "files": 49
+    },
+    {
+      "name": "codescope",
+      "files": 120
+    },
+    {
+      "name": "configs",
+      "files": 4
+    },
+    {
+      "name": "cosmocc",
+      "files": 3081
+    },
+    {
+      "name": "customFiles",
+      "files": 2
+    },
+    {
+      "name": "docs-bunker",
+      "files": 5
+    },
+    {
+      "name": "downloads",
+      "files": 8
+    },
+    {
+      "name": "el_arqueosofo",
+      "files": 4
+    },
+    {
+      "name": "estudios-premium-503",
+      "files": 18
+    },
+    {
+      "name": "evolaboratorio",
+      "files": 22
+    },
+    {
+      "name": "filemaster-pro",
+      "files": 855
+    },
+    {
+      "name": "firecrawl",
+      "files": 1574
+    },
+    {
+      "name": "freqtrade",
+      "files": 789
+    },
+    {
+      "name": "geoengine-test",
+      "files": 30
+    },
+    {
+      "name": "geoexplorador",
+      "files": 95
+    },
+    {
+      "name": "geoexplorador-domain-ingestion-upgrade",
+      "files": 11
+    },
+    {
+      "name": "geoexplorador-integracion",
+      "files": 8
+    },
+    {
+      "name": "geoexplorador-pipeline-upgrade",
+      "files": 7
+    },
+    {
+      "name": "godot_pi_suite",
+      "files": 25
+    },
+    {
+      "name": "haloy-test",
+      "files": 10
+    },
+    {
+      "name": "html-convertidor",
+      "files": 5
+    },
+    {
+      "name": "hyperframes",
+      "files": 11158
+    },
+    {
+      "name": "imperial",
+      "files": 492
+    },
+    {
+      "name": "imperial-backups",
+      "files": 3
+    },
+    {
+      "name": "imperial-bunker-20260920",
+      "files": 314
+    },
+    {
+      "name": "imperial-bunker-docs",
+      "files": 7
+    },
+    {
+      "name": "imperial-coin",
+      "files": 3
+    },
+    {
+      "name": "imperial-comm",
+      "files": 6
+    },
+    {
+      "name": "imperial-firma",
+      "files": 413
+    },
+    {
+      "name": "imperial-firma-prod",
+      "files": 378
+    },
+    {
+      "name": "imperial-flight-radar",
+      "files": 5
+    },
+    {
+      "name": "imperial-mini-bunker",
+      "files": 8872
+    },
+    {
+      "name": "imperial-monitor",
+      "files": 4
+    },
+    {
+      "name": "imperial-platform-v3",
+      "files": 3
+    },
+    {
+      "name": "imperial-python-scripts",
+      "files": 9535
+    },
+    {
+      "name": "imperial-scanner",
+      "files": 11
+    },
+    {
+      "name": "imperial-scripts",
+      "files": 3
+    },
+    {
+      "name": "imperial-studio",
+      "files": 17
+    },
+    {
+      "name": "imperial-system",
+      "files": 32
+    },
+    {
+      "name": "imperial-tools",
+      "files": 4
+    },
+    {
+      "name": "imperial-usb",
+      "files": 10
+    },
+    {
+      "name": "imperial_carbon",
+      "files": 9
+    },
+    {
+      "name": "imperial_geo_explorer",
+      "files": 36
+    },
+    {
+      "name": "imperial_geoengine",
+      "files": 49
+    },
+    {
+      "name": "imperial_vault",
+      "files": 8556
+    },
+    {
+      "name": "imperio",
+      "files": 1377
+    },
+    {
+      "name": "imperio-unificado",
+      "files": 30
+    },
+    {
+      "name": "imperio_unificado_visual",
+      "files": 16
+    },
+    {
+      "name": "inventario_imperial",
+      "files": 10
+    },
+    {
+      "name": "istmocargo-test",
+      "files": 5
+    },
+    {
+      "name": "kensaku",
+      "files": 454
+    },
+    {
+      "name": "keystores",
+      "files": 3
+    },
+    {
+      "name": "lab-fisica",
+      "files": 533
+    },
+    {
+      "name": "liteads-audit",
+      "files": 3
+    },
+    {
+      "name": "liteads-completo",
+      "files": 105
+    },
+    {
+      "name": "liteads-db-recovery.rWZiGT",
+      "files": 4
+    },
+    {
+      "name": "liteads-pro",
+      "files": 739
+    },
+    {
+      "name": "liteads_network_termux",
+      "files": 26
+    },
+    {
+      "name": "liteads_production",
+      "files": 22
+    },
+    {
+      "name": "liteads_production_v2",
+      "files": 33
+    },
+    {
+      "name": "liteads_test_env",
+      "files": 33
+    },
+    {
+      "name": "liteads_v3_equipos",
+      "files": 22
+    },
+    {
+      "name": "litedev",
+      "files": 12
+    },
+    {
+      "name": "litewa_app",
+      "files": 20
+    },
+    {
+      "name": "logs",
+      "files": 5
+    },
+    {
+      "name": "mapa-app",
+      "files": 7
+    },
+    {
+      "name": "mapa-test",
+      "files": 7455
+    },
+    {
+      "name": "mi_app_local",
+      "files": 608
+    },
+    {
+      "name": "misterdownloadmanager",
+      "files": 4047
+    },
+    {
+      "name": "mobile-agent-testers",
+      "files": 627
+    },
+    {
+      "name": "nginx",
+      "files": 3
+    },
+    {
+      "name": "openadserver",
+      "files": 110
+    },
+    {
+      "name": "pipeline",
+      "files": 6
+    },
+    {
+      "name": "proyecto2_liti_php",
+      "files": 28
+    },
+    {
+      "name": "prueba-termux",
+      "files": 3
+    },
+    {
+      "name": "repos",
+      "files": 65
+    },
+    {
+      "name": "repos-github",
+      "files": 1401
+    },
+    {
+      "name": "reversa",
+      "files": 6073
+    },
+    {
+      "name": "rustyfiles",
+      "files": 1371
+    },
+    {
+      "name": "scripts",
+      "files": 3
+    },
+    {
+      "name": "silica-lab",
+      "files": 11
+    },
+    {
+      "name": "simulador_2nm",
+      "files": 61
+    },
+    {
+      "name": "sismico-unificado",
+      "files": 5
+    },
+    {
+      "name": "sismo-imperial",
+      "files": 499
+    },
+    {
+      "name": "t-none",
+      "files": 5
+    },
+    {
+      "name": "t-py",
+      "files": 7
+    },
+    {
+      "name": "t-static",
+      "files": 7
+    },
+    {
+      "name": "t3code",
+      "files": 35225
+    },
+    {
+      "name": "tailremote",
+      "files": 345
+    },
+    {
+      "name": "taxshield_lab",
+      "files": 3
+    },
+    {
+      "name": "teardown-ref",
+      "files": 75
+    },
+    {
+      "name": "terminal-code",
+      "files": 143
+    },
+    {
+      "name": "termux-bridge",
+      "files": 6
+    },
+    {
+      "name": "termux-caller",
+      "files": 9
+    },
+    {
+      "name": "test-vuln",
+      "files": 3
+    },
+    {
+      "name": "test_pdfs",
+      "files": 4
+    },
+    {
+      "name": "visor-universal",
+      "files": 660
+    },
+    {
+      "name": "visual_forge_test",
+      "files": 8
+    },
+    {
+      "name": "web",
+      "files": 6
+    },
+    {
+      "name": "xss-test",
+      "files": 4
+    },
+    {
+      "name": "zeus-ai-enterprise",
+      "files": 53
+    },
+    {
+      "name": "zeus_real",
+      "files": 201
+    }
+  ],
+  "files": [
+    {
+      "project": "B-veda-Imperial",
+      "file": ".env.example"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": ".gitignore"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "bun.lock"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "index.html"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "metadata.json"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "package.json"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "server.ts"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "tsconfig.json"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "vercel.json"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "vite.config.ts"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": ".env"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "package-lock.json"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "vigia-deploy.sh"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": ".npmrc"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "arrancar-todo.sh"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "README.md"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": ".env.local"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "WILL_GIT_CRAWLER_MANIFEST.json"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": ".data/crm_workspace_state.json"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": ".data/mirror_sync_logs.json"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": ".data/pilot_heartbeats.json"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": ".data/worker_state.json"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": ".data/code_skills_blog.json"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "api/index.js"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "api/_server.mjs"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "public/apple-touch-icon.png"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "public/icon.svg"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "public/pwa-192x192.png"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "public/pwa-512x512.png"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "public/pwa-maskable-512x512.png"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "scripts/generate-pwa-icons.mjs"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "scripts/prepush.sh"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "server/runtime.ts"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "server/supabaseClient.ts"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "server/blog/chatEngine.ts"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "server/cloud/filesEngine.ts"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "server/cloudPilot/engine.ts"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "server/crm/engine.ts"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "server/gateway/portkeyGateway.ts"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "server/gemini/client.ts"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "server/mirror/engine.ts"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "src/App.tsx"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "src/index.css"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "src/main.tsx"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "src/components/AgentConsolePanel.tsx"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "src/components/ConfigGuidePanel.tsx"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "src/components/DiagnosticsPanel.tsx"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "src/components/GeminiChatBlogPanel.tsx"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "src/components/LivePilotPanel.tsx"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "src/components/MirrorSyncPanel.tsx"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "src/components/OfflineIndicator.tsx"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "src/components/PWAInstallButton.tsx"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "src/components/StatusText.tsx"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "src/components/TermuxCloudStation.tsx"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "src/components/WorkspaceCRMPanel.tsx"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "src/hooks/useOnlineStatus.ts"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "src/hooks/usePWAInstall.ts"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "src/types/system.ts"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "supabase/migrations/001_vault_core.sql"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "supabase/migrations/002_agents_and_skills.sql"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "supabase/migrations/003_portkey_providers.sql"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "supabase/migrations/004_cloud_pilot_heartbeats.sql"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "supabase/migrations/005_mirror_sync_runs.sql"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "supabase/migrations/006_diagnostic_incidents.sql"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "supabase/migrations/007_worker_jobs.sql"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "supabase/migrations/008_rls_and_indexes.sql"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "worker/index.ts"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "dev-dist/sw.js"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": "dev-dist/workbox-5d155c7a.js"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": ".vercel/repo.json"
+    },
+    {
+      "project": "B-veda-Imperial",
+      "file": ".vercel/README.txt"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": ".env.example"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": ".gitignore"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "bun.lock"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "index.html"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "metadata.json"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "package.json"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "server.ts"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "tsconfig.json"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "vercel.json"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "vite.config.ts"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": ".env"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "package-lock.json"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": ".npmrc"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "README.md"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": ".env.local"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "WILL_GIT_CRAWLER_MANIFEST.json"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "api/index.js"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "public/apple-touch-icon.png"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "public/icon.svg"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "public/pwa-192x192.png"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "public/pwa-512x512.png"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "public/pwa-maskable-512x512.png"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "server/app.ts"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "server/store.ts"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "shared/types.ts"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "src/App.tsx"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "src/index.css"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "src/main.tsx"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "src/components/CloudFilesModule.tsx"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "src/components/ConnectionPilot.tsx"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "src/components/GeminiChatModule.tsx"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "src/components/PWAInstallButton.tsx"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "src/components/SqlTermuxModal.tsx"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "src/components/TechnicalNotesModule.tsx"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "src/components/VercelVariablesModule.tsx"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "src/hooks/usePWAInstall.ts"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "src/lib/api.ts"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "src/lib/clipboard.ts"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": "supabase/schema.sql"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": ".vercel/project.json"
+    },
+    {
+      "project": "B-veda-Maestra",
+      "file": ".vercel/README.txt"
+    },
+    {
+      "project": "BACKUPS_HOY",
+      "file": "codescope-20260924-2100.tar.gz"
+    },
+    {
+      "project": "BACKUPS_HOY",
+      "file": "imperiobugbounty-20260924-2100.tar.gz"
+    },
+    {
+      "project": "BACKUPS_HOY",
+      "file": "imperiobugbountynative-20260924-2101.tar.gz"
+    },
+    {
+      "project": "BACKUPS_HOY",
+      "file": "pi-20260924-2101.tar.gz"
+    },
+    {
+      "project": "BACKUPS_HOY",
+      "file": "codescope-v2-fixes-20260924-2129.tar.gz"
+    },
+    {
+      "project": "BACKUPS_HOY",
+      "file": "codescope-v3-diagnostico-20260924-2250.tar.gz"
+    },
+    {
+      "project": "BACKUPS_HOY",
+      "file": "README.md"
+    },
+    {
+      "project": "BACKUPS_HOY",
+      "file": ".gitignore"
+    },
+    {
+      "project": "BACKUPS_HOY",
+      "file": "configs-20260924/bashrc.bak"
+    },
+    {
+      "project": "BACKUPS_HOY",
+      "file": "configs-20260924/gradle.properties.bak"
+    },
+    {
+      "project": "BACKUPS_HOY",
+      "file": "configs-20260924/bugbounty.db"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": ".ai-methods-gateway-state.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": ".cloud-pilot-state.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": ".env.example"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": ".gitignore"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "firebase-applet-config.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "index.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "metadata.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "package.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "tsconfig.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "vercel.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "vite.config.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": ".env"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": ".npmrc"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": ".autonomous-skills-state.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": ".env.local"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "bun.lock"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "package-lock.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": ".multimodal-bloc-state.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": ".boveda-storage-audit-logs.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": ".voz-de-mando-state.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": ".command-center-state.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "autonomous-247-state.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "estado_boveda.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "sovereign-brain-mode.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "sovereign-knowledge-cache.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "boveda_checkin.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": ".agent-memory.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": ".workspaces-state.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "esquema_sebastian.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "sebastianDb.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": ".vercelignore"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "sebastianVaultArchiver.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "api/_server.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "api/index.js"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "dev-dist/sw.js"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "dev-dist/workbox-afac4cd2.js"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "public/apple-touch-icon.png"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "public/icon.svg"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "public/pwa-192x192.png"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "public/pwa-512x512.png"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "public/pwa-maskable-512x512.png"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "public/manifest.webmanifest"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/aiEngine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/openapi.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/security.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/agents/memoryStore.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/agents/teamEngine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/cloud/connectors.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/cloud/contentInspector.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/cloud/cryptoVault.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/cloud/scannerEngine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/cloud/secretLeakScanner.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/cloudPilot/engine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/gateway/portkeyGateway.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/harvester/engine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/harvester/politeFetcher.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/harvester/securityScanner.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/orchestrator/adapters.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/orchestrator/diagnosticsEngine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/orchestrator/engine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/orchestrator/schemaInterpreter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/storage/engine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/storage/multipartParser.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/storage/agentFileSystem.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/workspaces/engine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/workspaces/modelCatalog.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/workspaces/seniorRoles.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/workstations/engine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/autonomous/engine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/autonomous/worker247.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/audit/systemAuditor.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/workbench/engine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/multimodalBloc/engine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/multimodalBloc/driveAndLocalBridge.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/studio/publisher.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/vozMando/orchestratorEngine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/vozMando/commandCenterEngine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/vozMando/neuralTtsEngine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/vozMando/termuxBridgeEngine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/vozMando/workProgressEngine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/architectureTemplates.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/codeVerifier.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/sovereignEngine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/githubCodeHealer.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/assemblyLine20.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/cloudDirectBridge.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/rustyFilesArchiveEngine.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/firecrawlWebBridge.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/smartCloudAutoRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/localLlamaSemanticBridge.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/systematicCodeOrchestrator.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/sebastian3dPersistenceRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/sebastianCoreDirectives.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/assemblyLine50.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/tallerPosRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/sebastianBlueprintStudioRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/sebastianGlobalIntegrationRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/guestPassRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/bookAcademyStudioRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/llamaFleetAuditRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/custodiaSamuelRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/sebastianIdentityPrompt.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/termuxHealerRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/universalSkillHarvesterRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/esdrasOmniSearchRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/vercelFleetFixerRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/scientificCoreRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/zorobabelGlobalFoldersRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/webTermuxTerminalRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/rustyFilesWebRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/gamalielHyperVelocityRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/softwareQualityMenuRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/imperialBrain/unlimitedClipboardRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "server/routes/sebastian-orden-tomadaRouter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/App.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/index.css"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/main.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/vite-env.d.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/AIMethodsControlPanel.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/AgentTeamPanel.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/AppBuilderStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/BlenderViewport3D.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/CaptureHub.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/ChannelsMatrixPanel.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/CloudHubPanel.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/CloudStatusPilot.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/HarvesterPanel.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/MasterModePanel.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/PWAInstallButton.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/QuickCaptureFloatingModal.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/SkillsVault.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/SoftwareIntegrator.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/StorageInboxPanel.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/SupabaseCloudPanel.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/TasksOrchestratorPanel.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/ToolWorkstationsPanel.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/WorkspacesHubPanel.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/AutonomousFactoryPanel.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/InternalWorkbenchPanel.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/MultimodalBlocPanel.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/DriveAndPhoneBridgeSection.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/AgentStorageAuditPanel.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/VozDeMandoHub.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/FleetCatalogWorkbench.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/CasillaAnchor.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/VoiceChatControls.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/Autonomous247Control.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/SebastianCopyBloc.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/SebastianQrStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/TermuxBridgeManualPanel.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/WorkProgressCenter.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/LiveAnalysisExportBloc.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/SovereignBrainStudioBar.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/QuickCommandsBar.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/SkillsPermanentPanel.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/AssemblyAndSupabaseBar.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/PreDeployGuard247Panel.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/QrAssemblyQuickAction.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/PermanentFleetMonitor.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/ImperialCommandPlaybook.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/LocalLlamaSemanticChat.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/GuestQrPassManager.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/BookAcademy3DStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/SamuelCustodiaModal.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/SublimationBibleStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/NetworkSymmetricTelemetry.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/TwinCodingAcademy.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/CellRepairEnterpriseStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/VozDeMandoHub.tsx.bak"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/VozDeMandoHub.tsx.bak3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/VozDeMandoHub.tsx.bak4"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/CisnerMasterStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/JonasMasterStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/SerafinMasterStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/MateoMasterStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/LiveMasterStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/EngineeringDivisionTrio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/NehemiasFactoryStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/TermuxEngineerBox.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/WillTermuxStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/LucasMarketingSeoStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/EsdrasOmniExplorerStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/CommanderUniversalChatBox.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/ScientificCoreStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/ZorobabelGlobalFoldersStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/RustyFilesWebStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/GamalielHyperVelocityStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/components/SoftwareQualityMenuStudio.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/data/supabaseBlueprint.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/data/casillasRegistry.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/data/imperialVoices.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/data/top5CloudCatalog.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/data/imperialPlaybookData.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/data/imperialSoftwareBookData.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/data/twinAcademyCurriculum.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/data/mobileRepairKnowledge.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/hooks/usePWAInstall.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/hooks/useDraggableFloatingPosition.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/hooks/useImperialVoice.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/i18n/translations.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/lib/googleDriveAuth.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/lib/supabase.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/lib/zipExporter.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/store/useVaultStore.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/types/vault.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "src/utils/analysisConverters.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/CLEAN_RUN.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/schema.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/storage.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/migrations/002_harvester_module.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/migrations/003_cloud_agents_memory.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/migrations/004_master_orchestrator.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/migrations/005_workspaces_chats_tasks.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/migrations/006_internal_storage_inbox.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/migrations/007_workstations_workflow.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/migrations/008_ai_methods_cloud_pilot.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/migrations/009_autonomous_skills_factory.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/migrations/010_multimodal_bloc_harvester.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/migrations/011_storage_audit_and_drive.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/migrations/012_voz_de_mando_memory.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/migrations/013_command_center_digital_twin.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/migrations/014_fleet_catalog_and_work_states.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/migrations/boveda_sebastian_orden_tomada.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/migrations/015_guest_qr_passes.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "supabase/migrations/016_cisner_master_executions.sql"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "worker/harvester-worker.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "worker/heartbeat-cron.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "worker/termux-agent.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "worker/workspace-worker.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": ".vercel/project.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": ".vercel/README.txt"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-01-orquestador/AGENT_WORKSPACE.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-02-buscador-web/AGENT_WORKSPACE.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-03-buscador-github/AGENT_WORKSPACE.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-04-explorador-nubes/AGENT_WORKSPACE.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-05-lector-ocr/AGENT_WORKSPACE.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-06-analista-media/AGENT_WORKSPACE.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-07-lector-qr/AGENT_WORKSPACE.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-08-clasificador/AGENT_WORKSPACE.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-09-auditor-seguridad/AGENT_WORKSPACE.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-10-arquitecto/AGENT_WORKSPACE.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-11-fullstack-dev/AGENT_WORKSPACE.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-11-fullstack-dev/healthCheck.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-11-fullstack-dev/deploy-cloud.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-11-fullstack-dev/sebastian-sube-un-software-nuev.txt"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-11-fullstack-dev/blender-3d/torre-modular-de-telemetria-futurista-en-acero-y-vidrio.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-11-fullstack-dev/self-heal-patches/.npmrc"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-11-fullstack-dev/command-center/boveda-imperil/smoke-cc.txt"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-11-fullstack-dev/extraidos/smoke-cc-pkg-extraido/command-center/boveda-imperil/smoke-cc.txt"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-11-fullstack-dev/paquetes/smoke-cc-pkg.zip"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-11-fullstack-dev/termux-inbox/smoke-cc.txt"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-11-fullstack-dev/fleet-fixes/boveda-imperil/REMEDIATION_PLAN.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-11-fullstack-dev/fleet-fixes/boveda-imperil/vercel-headers-patch.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-11-fullstack-dev/casillas-qa/casilla-20-audit.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-11-fullstack-dev/casillas-qa/casilla-4-audit.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-11-fullstack-dev/casillas-qa/casilla-7-audit.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-12-db-sql/AGENT_WORKSPACE.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-13-android-deploy/AGENT_WORKSPACE.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-13-android-deploy/subir-proyecto-termux.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-13-android-deploy/termux-npmrc-config.npmrc"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-14-qa-revisor/AGENT_WORKSPACE.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "data/agents-storage/agente-15-bibliotecario/AGENT_WORKSPACE.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "agent-outputs/AGENT_WORKSPACE.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/API_FLAGS.txt"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/LICENSE"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/README.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/compose.base.yml"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/compose.rocm.yml"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/compose.yml"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/dockerfile.dev"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/inference.ipynb"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/mkdocs.yml"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/pyproject.toml"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/pyrightconfig.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/uv.lock"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/.gitignore"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/README.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/eslint.config.js"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/index.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/package-lock.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/package.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/tsconfig.app.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/tsconfig.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/tsconfig.node.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/vite.config.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/public/vite.svg"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/src/App.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/src/index.css"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/src/main.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/src/assets/react.svg"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/src/components/ui/alert.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/src/components/ui/badge.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/src/components/ui/button.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/src/components/ui/card.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/src/components/ui/collapsible.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/src/components/ui/dialog.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/src/components/ui/label.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/src/components/ui/scroll-area.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/src/components/ui/separator.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/src/components/ui/slider.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/src/components/ui/switch.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/src/components/ui/textarea.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/src/components/ui/toggle-group.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/awesome_webui/src/lib/utils.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docker/Dockerfile"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docker/Dockerfile.rocm"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/CNAME"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/README.ar.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/README.es.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/README.ja.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/README.ko.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/README.pt-BR.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/README.zh.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/requirements.txt"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/ar/index.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/ar/inference.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/ar/install.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/assets/Fish_Audio_Drama_3_Technical_Report.pdf"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/assets/chattemplate.png"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/assets/logo.svg"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/assets/totalability.png"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/en/index.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/en/inference.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/en/install.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/es/index.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/es/inference.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/es/install.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/ja/index.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/ja/inference.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/ja/install.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/ko/index.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/ko/inference.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/ko/install.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/pt/index.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/pt/inference.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/pt/install.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/stylesheets/extra.css"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/zh/index.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/zh/inference.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/docs/zh/install.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/content_sequence.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/conversation.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/tokenizer.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/configs/modded_dac_vq.yaml"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/inference_engine/__init__.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/inference_engine/reference_loader.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/inference_engine/utils.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/inference_engine/vq_manager.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/dac/__init__.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/dac/inference.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/dac/modded_dac.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/dac/rvq.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/text2semantic/__init__.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/text2semantic/errors.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/text2semantic/inference.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/text2semantic/llama.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/text2semantic/sampling.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/text2semantic/fish_omni/__init__.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/text2semantic/fish_omni/backbone.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/text2semantic/fish_omni/chunking.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/text2semantic/fish_omni/config.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/text2semantic/fish_omni/fp8_moe.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/text2semantic/fish_omni/generate.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/text2semantic/fish_omni/layers.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/text2semantic/fish_omni/model.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/text2semantic/fish_omni/moe.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/models/text2semantic/fish_omni/tower.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/utils/__init__.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/utils/context.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/utils/file.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/utils/schema.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/fish_speech/utils/utils.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/tests/test_active_kv_attention.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/tests/test_drama3_chunking.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/tests/test_fish_omni_backbone.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/tests/test_fish_omni_generate.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/tests/test_server_drama3.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/tests/test_visualization.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/tools/api_client.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/tools/api_server.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/tools/drama3_ref_test.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/tools/tts_sample.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/tools/server/api_utils.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/tools/server/exception_handler.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/tools/server/inference.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/tools/server/model_manager.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/tools/server/model_utils.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "voces/fish-speech/tools/server/views.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "docs/estado_boveda.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "docs/index.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "docs/search.js"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "scripts/guardia-pre-deploy.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "scripts/samuel-key-closer.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "scripts/will-fix-all-vercel.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "scripts/will-immortal-daemon.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "scripts/zorobabel-auto-upgrade-fleet.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "scripts/will-git-crawler-audit-and-heal.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/security-audit/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/claude-seo/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/teardown-3d/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/banana3-3d-poster/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/banana3-3d-poster/README_en.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/banana3-3d-poster/references/art-direction-and-typography.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/banana3-3d-poster/references/font-catalog-50.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/banana3-3d-poster/scripts/build_poster_project.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/banana3-3d-poster/scripts/init_poster_task.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/banana3-3d-poster/scripts/qa_video_strip.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/banana3-3d-poster/scripts/verify_poster_layers.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/figma/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/figma/scripts/verify-motion.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/figma/scripts/lib/literal-media-input.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/figma/scripts/lib/windows-exe-search.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/biennale-yellow/FRAME.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/biennale-yellow/caption-skin.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/biennale-yellow/frame-showcase.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/blockframe/FRAME.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/blockframe/caption-skin.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/blockframe/frame-showcase.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/blue-professional/FRAME.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/blue-professional/caption-skin.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/blue-professional/frame-showcase.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/bold-poster/FRAME.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/bold-poster/caption-skin.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/bold-poster/frame-showcase.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/broadside/FRAME.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/broadside/caption-skin.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/broadside/frame-showcase.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/capsule/FRAME.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/capsule/caption-skin.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/capsule/frame-showcase.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/cartesian/FRAME.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/cartesian/caption-skin.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/cartesian/frame-showcase.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/cobalt-grid/FRAME.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/cobalt-grid/caption-skin.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/cobalt-grid/frame-showcase.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/code-editorial/FRAME.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/code-editorial/caption-skin.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/code-editorial/frame-showcase.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/code-editorial/fonts/EBGaramond-400.woff2"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/code-editorial/fonts/EBGaramond-700.woff2"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/code-editorial/fonts/Inter-400.woff2"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/code-editorial/fonts/Inter-700.woff2"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/code-editorial/fonts/JetBrainsMono-400.woff2"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/code-editorial/fonts/JetBrainsMono-700.woff2"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/code-editorial/fonts/OFL-eb-garamond.txt"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/code-editorial/fonts/OFL-inter.txt"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/code-editorial/fonts/OFL-jetbrains-mono.txt"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/coral/FRAME.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/coral/caption-skin.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/coral/frame-showcase.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/creative-mode/FRAME.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/creative-mode/caption-skin.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/creative-mode/frame-showcase.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/daisy-days/FRAME.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/daisy-days/caption-skin.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/daisy-days/frame-showcase.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/editorial-forest/FRAME.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/editorial-forest/caption-skin.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/assets/frame-presets/editorial-forest/frame-showcase.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/captions.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/film.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/format.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/look.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/motion.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/overlays.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/path-tracing.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/plugin-installation.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/review.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/runtimes.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/skill-lifecycle.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/sound.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/spec.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/story.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/storyboard-format.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/storyboard.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/types/3d.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/types/character.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/types/data.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/types/explainer.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/types/launch.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/types/music.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/references/types/vertical.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/scripts/bake-basemap.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/scripts/bake-basemap.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/scripts/literal-media-paths.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/scripts/locate.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/scripts/locate.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/scripts/plugin-cli.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/scripts/plugin-cli.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/scripts/lib/link-safe-write.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/scripts/lib/link-safe-write.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/scripts/lib/literal-media-input.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/scripts/lib/main-module.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/scripts/lib/main-module.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/scripts/lib/trusted-package.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/scripts/lib/windows-exe-search.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes/scripts/lib/windows-exe-search.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-cli/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-cli/references/beats.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-cli/references/cloud.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-cli/references/cloudrun.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-cli/references/compare-and-batch.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-cli/references/conventions.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-cli/references/doctor-browser.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-cli/references/feedback.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-cli/references/init-and-scaffold.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-cli/references/lambda.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-cli/references/lint-validate-inspect.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-cli/references/preview-render.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-cli/references/unattended.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-cli/references/upgrade-info-misc.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-registry/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-registry/examples/add-block.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-registry/examples/add-component.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-registry/references/component-quality-bar.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-registry/references/contributing.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-registry/references/demo-html-pattern.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-registry/references/discovery.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-registry/references/install-locations.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-registry/references/placeholder-material.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-registry/references/search.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-registry/references/templates.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-registry/references/wiring-blocks.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/hyperframes-registry/references/wiring-components.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/.gitignore"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/CREDITS.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/chime.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/click-soft.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/click.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/error.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/glitch-1.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/glitch-2.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/glitch-3.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/impact-bass-1.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/impact-bass-2.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/key-press.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/manifest.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/notification.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/ping.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/pop.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/riser.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/sparkle.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/typing.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/whoosh-cinematic.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/whoosh-short.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/assets/sfx/whoosh.mp3"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/references/bgm.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/references/remove-background.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/references/requirements.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/references/sfx.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/references/transcribe.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/references/tts-to-captions.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/references/tts.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/references/captions/authoring.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/references/captions/motion.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/references/captions/transcript-handling.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/audio.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/audio.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/carve.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/carve.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/extract-audio-data.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/extract-audio-data.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/gemini-pipeline.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/heygen-tts.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/heygen-tts.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/heygen-voice.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/heygen-voice.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lyria-recipe.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lyria-recipe.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/media-input.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/recording.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/trusted-program.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/trusted_program.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/wait-bgm.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/wait-bgm.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/audio-carve.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/audio-meta.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/audio-meta.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/bgm-volume.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/bgm.launch.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/bgm.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/bgm.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/concurrency.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/concurrency.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/gemini-auth.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/gemini-auth.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/gemini-auth.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/gemini-auth_test.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/gemini-tts.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/gemini-tts.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/heygen.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/heygen.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/main-module.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/media-input.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/media-record.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/media-record.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/openverse.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/project-path.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/project-path.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/python.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/python.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/recording.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/sfx.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/sfx.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/tts.cleanup.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/tts.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/tts.spawn.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/tts.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/voice-credit.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/audio/scripts/lib/voice-credit.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/luts/README.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/luts/index.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/references/audio.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/references/grading.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/references/heygen.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/references/local.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/references/media-treatment-recipes.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/references/media-treatments.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/references/memory.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/references/meta.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/references/mixing.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/references/operations.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/references/resolve.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/references/setup-providers.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/references/telemetry-dashboard.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/audio-duck.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/compatibility.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/dither.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/dither.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/eval.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/memory-output.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/prefs.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/recipe.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/resolve-plugin.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/resolve.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/transcribe.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/transcribe.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/transcript-cut.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/transcript-cut.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/config-lock.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/credit-limit.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/cutlist.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/duck.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/error-diffusion.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/index-gen.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/link-safe-write.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/literal-media-input.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/manifest.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/media-fetch.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/media-home.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/npx-sync.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/parakeet-words.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/prefs-store.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/received-env.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/recipe-store.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/telemetry-opt-out.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/telemetry.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/telemetry.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/terminal-text.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/transcriptCutFade.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/walk-budget.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/windows-exe-search.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/media-use/scripts/lib/words.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/.gitkeep"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/.gitignore"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/run.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/.gitignore"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/README.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/expected.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/hf-src/index.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/hf-src/compositions/title.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/package.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/remotion.config.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/tsconfig.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/src/Root.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/src/TitleCard.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/src/index.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/.gitignore"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/README.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/expected.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/setup.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/hf-src/index.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/hf-src/compositions/scene-1.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/hf-src/compositions/scene-2.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/hf-src/compositions/scene-3.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/package.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/remotion.config.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/tsconfig.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/src/MultiScene.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/src/Root.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/src/index.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/.gitignore"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/README.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/expected.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/hf-src/index.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/hf-src/compositions/scene-1.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/hf-src/compositions/scene-2.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/hf-src/compositions/scene-3.html"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/package.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/remotion.config.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/tsconfig.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/Root.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/Stargazed.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/index.ts"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/components/AnimatedNumber.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/components/StatCard.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/components/UnderlinedText.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/scenes/OutroScene.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/scenes/StatsScene.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/scenes/TitleScene.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/README.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/expected.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/validate.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/01-use-state.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/02-use-effect-deps.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/03-async-metadata.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/04-third-party-react.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/05-lambda-config.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/06-warnings-only.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/07-custom-hook.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/08-mixed.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/references/api-map.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/references/escape-hatch.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/references/eval.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/references/fonts.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/references/limitations.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/references/lottie.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/references/media.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/references/parameters.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/references/sequencing.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/references/timing.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/references/transitions.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/scripts/.gitkeep"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/scripts/lint_source.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/scripts/tests/boxSizing.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/scripts/tests/corpusCli.test.mjs"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/scripts/tests/smoke.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/scripts/tests/fixtures/blocker.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/remotion-to-hyperframes/scripts/tests/fixtures/clean.tsx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/reverse-any-video/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/reverse-any-video/references/animated.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/reverse-any-video/references/match.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/reverse-any-video/references/people.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/reverse-any-video/references/start.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/slideshow/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/slideshow/references/standalone-harness.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/style-sampling/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/style-sampling/references/remix.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/sebastian-imperial-master/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/mcp-ai-observability/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/devops-cicd-containers/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/testing-security-qa/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/tailremote/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/tailremote/README.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/cosmopolitan-ape/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/agent-skills-atlas/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/mobile-agent-testers/README.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/mobile-agent-testers/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/mobile-agent-testers/skills/mobile-agent-testers/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/kensaku-mcp/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/misterdownloadmanager/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/diorama-3d-threejs-optimizer/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/simulation-chamber-modular-lab/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/openscad-parametric-cad-ai/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "skills/public-apis-catalog/SKILL.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/.gitattributes"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/.gitignore"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/AGENTS.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/LICENSE"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/README.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/styles.py"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/docs/maintainers.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/docs/viewer.webp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/examples/wet-enamel/README.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/examples/wet-enamel/enamel.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/examples/wet-enamel/lamp.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/examples/wet-enamel/main.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/examples/wet-enamel/preview.webp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/examples/wet-enamel/test.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/LICENSE"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/README.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/.gitattributes"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/.gitignore"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/BUILD.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/LICENSE"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/README.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/common/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/common/install-score.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/common/print.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/common/type.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/README.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/cut.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/frame.jpg"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/beacon/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/beacon/core.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/beacon/field.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/beacon/fixture.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/beacon/lens.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/beacon/materials.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/beacon/mesh.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/beacon/optics.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/beacon/render.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/field/action.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/field/breakers.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/field/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/field/fleet.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/field/geometry.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/field/island.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/field/light.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/field/math.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/field/night.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/field/paint.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/field/render.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/field/weather.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/field/windscreen.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/field/shared/base.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/field/shared/geometry.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/field/shared/letters.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/field/shared/rover.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/field/shared/rover.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/flight/airframe.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/flight/base.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/flight/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/flight/drift.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/flight/hamlet.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/flight/island.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/flight/main.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/flight/night.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/flight/optics.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/flight/optics2.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/flight/performance.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/flight/raster.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/flight/scene.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/flight/shade.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/flight/shutter.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/flight/skerries.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/flight/tender.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/town/base.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/town/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/town/camera.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/town/finish.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/town/garage.inc"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/town/geometry.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/town/landscape.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/town/letters.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/town/pad.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/town/place.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/town/raster.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/town/render.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/town/rover.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/town/rover.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/town/town.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/town/town.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/blackout/town/village.inc"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/card/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/card/card.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/field/action.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/field/breakers.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/field/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/field/fleet.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/field/geometry.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/field/island.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/field/light.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/field/math.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/field/paint.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/field/render.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/field/weather.hx"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/field/shared/base.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/field/shared/geometry.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/field/shared/letters.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/field/shared/rover.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/field/shared/rover.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/flight/airframe.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/flight/base.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/flight/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/flight/drift.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/flight/hamlet.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/flight/island.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/flight/main.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/flight/optics.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/flight/optics2.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/flight/raster.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/flight/scene.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/flight/shade.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/flight/skerries.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/flight/tender.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/fuse/audio.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/fuse/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/fuse/fuse.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/fuse/location.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/fuse/mechanics.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/fuse/music.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/fuse/offshore.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/fuse/render.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/fuse/roads.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/fuse/timeline.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/nightcab/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/nightcab/unit.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/town/base.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/town/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/town/camera.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/town/finish.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/town/garage.inc"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/town/geometry.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/town/landscape.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/town/letters.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/town/pad.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/town/place.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/town/raster.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/town/render.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/town/rover.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/town/rover.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/town/town.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/town/town.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film01/town/village.inc"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/README.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/cut.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/frame.jpg"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/card/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/card/card.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/dub/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/dub/finale.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/dub/render.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/dub/original/audio.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/dub/original/band.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/dub/original/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/dub/original/foley.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/dub/original/leaves.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/dub/original/render.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/dub/original/timeline.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/air.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/ascensore.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/autumn.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/autumn.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/autumn_cast.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/autumn_gale.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/autumn_garden.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/autumn_leaf.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/autumn_park.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/autumn_riders.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/autumn_tree.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/bounce.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/camera.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/concierge.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/courage.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/fittings.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/geometry.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/hall.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/last_try.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/light.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/lobby.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/optics.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/polisher.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/polisher.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/polisher_body.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/polisher_case.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/polisher_motion.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/polisher_running.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/polisher_signal.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/polisher_wear.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/render.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/salon.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/shutter.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/signage.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/stage.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/surfaces.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/sycamore.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/turbine.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/effort/yoke.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/air.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/ascensore.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/autumn.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/autumn.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/autumn_cast.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/autumn_gale.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/autumn_garden.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/autumn_leaf.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/autumn_park.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/autumn_riders.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/autumn_tree.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/bounce.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/camera.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/concierge.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/fittings.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/geometry.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/hall.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/light.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/lobby.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/optics.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/polisher.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/polisher.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/polisher_body.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/polisher_case.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/polisher_motion.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/polisher_running.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/polisher_signal.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/polisher_wear.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/render.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/salon.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/shutter.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/signage.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/stage.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/surfaces.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/autumn_proofs/autumn_clearance.cc"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/lobby/polisher_proofs/polisher_check.cc"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/pulse/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/pulse/desperation.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/pulse/mechanical.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/pulse/previous.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/pulse/render.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/pulse/sun.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/pulse/traction.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/pulse/previous/finale.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/pulse/previous/original/audio.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/pulse/previous/original/band.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/pulse/previous/original/foley.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/pulse/previous/original/leaves.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/pulse/previous/original/render.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/pulse/previous/original/timeline.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sound/audio.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sound/band.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sound/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sound/foley.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sound/leaves.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sound/render.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sound/timeline.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sun/binnacle.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sun/botany.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sun/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sun/camera.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sun/choreography.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sun/foundry.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sun/light.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sun/render.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sun/running.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sun/shutter.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sun/spindle.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sun/timeofday.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/sun/workshop.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/tessera/Makefile"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/tessera/air.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/tessera/atelier.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/tessera/bounce.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/tessera/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/tessera/camera.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/tessera/continuity.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/tessera/counter.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/tessera/hotel.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/tessera/light.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/tessera/optics.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/tessera/render.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/tessera/running.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/tessera/shutter.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/tessera/specimen.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film02/tessera/test_marks.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film03/README.md"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film03/cut.json"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film03/frame.jpg"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film03/accident/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film03/accident/pickup.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film03/accident/unit.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film03/awake/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film03/awake/crane_act.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film03/awake/lens.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film03/awake/weather.h"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film03/awake/qa/static.cpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film03/breath/audio.hpp"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film03/breath/build.sh"
+    },
+    {
+      "project": "Boveda-15-Agentes",
+      "file": "engines/cpp-3d-styles/films/night-shift/film03/breath/composition.hpp"
+    }
+  ],
+  "commands": [
+    {
+      "cat": "B\u00f3veda Imperial",
+      "title": "Levantar Servidor Local :3000",
+      "cmd": "cd ~/Boveda-15-Agentes && nohup npm run dev > ~/imperial.log 2>&1 &"
+    },
+    {
+      "cat": "Will & Skills",
+      "title": "Auditar y Reparar Herramientas Git",
+      "cmd": "cd ~/Boveda-15-Agentes && node scripts/will-git-crawler-audit-and-heal.mjs"
+    },
+    {
+      "cat": "Zorobabel",
+      "title": "Completar Papeleos (Sin tocar LiteAds/IstmoCargo)",
+      "cmd": "cd ~/Boveda-15-Agentes && node scripts/zorobabel-auto-upgrade-fleet.mjs"
+    },
+    {
+      "cat": "Vercel",
+      "title": "Estructurar vercel.json en Toda la Flota",
+      "cmd": "cd ~/Boveda-15-Agentes && node scripts/will-fix-all-vercel.mjs"
+    },
+    {
+      "cat": "Android Anti-Kill",
+      "title": "Activar Guardi\u00e1n Perpetuo Termux",
+      "cmd": "cd ~/Boveda-15-Agentes && nohup bash scripts/will-immortal-daemon.sh >/dev/null 2>&1 &"
+    },
+    {
+      "cat": "Samuel",
+      "title": "Cierre L\u00e9xico de Llaves en Toda la F\u00e1brica",
+      "cmd": "cd ~/Boveda-15-Agentes && node scripts/samuel-key-closer.mjs --auto --phase=CIERRE_DE_LLAVES"
+    },
+    {
+      "cat": "Git",
+      "title": "Subida R\u00e1pida a GitHub (--no-verify)",
+      "cmd": "git add -A && git commit -m 'feat: update' && git push origin main --no-verify"
+    }
+  ]
+}
