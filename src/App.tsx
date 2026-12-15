@@ -1,3 +1,8 @@
+import { createClient } from '@supabase/supabase-js';
+const sbUrl = import.meta.env.VITE_SUPABASE_URL || '';
+const sbKey = import.meta.env.VITE_SUPABASE_ANON_KEY || '';
+const supabase = sbUrl && sbKey ? createClient(sbUrl, sbKey) : null;
+
 import React, { useMemo, useState } from 'react';
 import { Check, Compass, Copy, ExternalLink, FileCode2, Folder, Globe, Mic, Play, Search, Terminal, Volume2 } from 'lucide-react';
 import fleetData from './data/fleetIndex.json';
@@ -26,6 +31,7 @@ export default function App() {
     rd.onload = () => {
       const data = String(rd.result || '');
       setClipVault({ label: f.name, kind: isTxt ? 'code' : 'media', bytes: data.length, data });
+      if (supabase) { void supabase.from('cisner_master_executions').insert({ department: 'IMPERIAL BROWSER CLIPBOARD', order_prompt: f.name, output_result: data.slice(0, 8000), steps_completed: 8 }); }
       if (isTxt) setQuery(f.name);
     };
     if (isTxt) rd.readAsText(f); else rd.readAsDataURL(f);
