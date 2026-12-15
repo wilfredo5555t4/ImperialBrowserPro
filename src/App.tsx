@@ -17,6 +17,28 @@ export default function App() {
   const [query, setQuery] = useState('');
   const [copied, setCopied] = useState('');
 
+  const [clipVault, setClipVault] = useState<{ label: string; kind: string; bytes: number; data: string } | null>(null);
+  const handleUnlimitedUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const f = e.target.files?.[0];
+    if (!f) return;
+    const rd = new FileReader();
+    const isTxt = f.type.startsWith('text/') || /\.(ts|tsx|js|py|json|md|sql|html|css|sh)$/i.test(f.name);
+    rd.onload = () => {
+      const data = String(rd.result || '');
+      setClipVault({ label: f.name, kind: isTxt ? 'code' : 'media', bytes: data.length, data });
+      if (isTxt) setQuery(f.name);
+    };
+    if (isTxt) rd.readAsText(f); else rd.readAsDataURL(f);
+    e.target.value = '';
+  };
+  const copyUnlimitedVault = () => {
+    if (!clipVault) return;
+    try { navigator.clipboard?.writeText(clipVault.data); } catch {}
+    setCopied('vault');
+    setTimeout(() => setCopied(''), 1400);
+  };
+  // UNLIMITED_CLIPBOARD_VAULT
+
   const speak = (text: string) => {
     if ('speechSynthesis' in window) {
       window.speechSynthesis.cancel();
@@ -92,6 +114,24 @@ export default function App() {
             <button onClick={toggleVoiceSearch} className="px-3 h-9 rounded-xl bg-rose-600 hover:bg-rose-500 text-white inline-flex items-center gap-1"><Mic className="w-4 h-4" /><span>Voz</span></button>
           </div>
         </header>
+
+        {/* Barra Portapapeles Ilimitado Interno (Código, Fotos y Videos sin límite) */}
+        <div className="rounded-2xl border border-violet-500/40 bg-violet-950/20 p-3 flex flex-wrap items-center justify-between gap-2 text-xs">
+          <span className="font-extrabold text-violet-300">
+            📦 Portapapeles Ilimitado Interno: {clipVault ? `${clipVault.label} (${Math.max(1, Math.round(clipVault.bytes / 1024))} KB · ${clipVault.kind.toUpperCase()})` : 'Listo para código masivo, fotos y videos sin límite'}
+          </span>
+          <div className="flex items-center gap-2">
+            <label className="px-3 h-8 rounded-lg bg-violet-600 hover:bg-violet-500 text-white font-bold inline-flex items-center cursor-pointer">
+              <span>+ Cargar Código/Foto/Video Sin Límite</span>
+              <input type="file" onChange={handleUnlimitedUpload} className="hidden" />
+            </label>
+            {clipVault && (
+              <button onClick={copyUnlimitedVault} className="px-3 h-8 rounded-lg bg-emerald-600 text-white font-bold">
+                {copied === 'vault' ? '✓ Copiado Ilimitado' : 'Copiar Todo'}
+              </button>
+            )}
+          </div>
+        </div>
 
         <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-3 flex flex-col sm:flex-row gap-2">
           <div className="flex-1 flex items-center gap-2 bg-black/80 border border-slate-700 rounded-xl px-3">
